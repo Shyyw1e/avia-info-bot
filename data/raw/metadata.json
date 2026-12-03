@@ -1,0 +1,11 @@
+{
+  "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+  "description_url": "https://ourairports.com/data/",
+  "license": "Public Domain (OurAirports)",
+  "retrieved_at_utc": "2026-12-03T06:21:59.597077+00:00",
+  "source_sha256": "f310a124ea1e6fb0e3a7db7737b9e5021d2e5718666bc140e66bbc1170cc4d88",
+  "subset_sha256": "ab4f16b2e8b2f0ee6c13009e89586465bac5dd149e23c75843e3915a28a65c6b",
+  "source_rows": 86436,
+  "subset_rows": 1852,
+  "selection": "iso_country == 'RU'; все столбцы и типы аэропортов сохранены"
+}
